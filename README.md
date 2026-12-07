@@ -17,9 +17,7 @@
 
 O **Treino de Entrevista** nasceu a partir de um desafio prático da **Alura** para criação de um gerador de perguntas de entrevista. Em vez de manter apenas o fluxo básico do prompt inicial, o aplicativo foi expandido para funcionar como um **simulador de treino ativo**, oferecendo mais contexto, controle e prática real para pessoas candidatas.
 
-<!-- Caso adicione um print ou GIF da tela, basta criar a pasta assets/ e ativar a linha abaixo:
-![Demonstração do Treino de Entrevista](./assets/demo.gif)
--->
+![Demonstração do Simulador de Entrevista](./simulador-entrevista.gif)
 
 ---
 
