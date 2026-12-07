@@ -1,0 +1,6 @@
+{
+  "name": "Treino de Entrevista",
+  "description": "Aplicativo para praticar entrevistas de emprego com perguntas direcionadas, dicas objetivas e avaliação de respostas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
